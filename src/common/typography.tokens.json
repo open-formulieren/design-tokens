@@ -6,20 +6,6 @@
     "utrecht-link": {
       "font-family": {"value": "{of.typography.sans-serif.font-family}"}
     },
-    "text": {
-      "mobile": {
-        "margin": {"value": "20px"}
-      },
-      "tablet": {
-        "margin": {"value": "20px"}
-      },
-      "laptop": {
-        "margin": {"value": "20px"}
-      },
-      "desktop": {
-        "margin": {"value": "20px"}
-      }
-    },
     "typography": {
       "sans-serif": {
         "font-family": {"value": "Fira Sans, Calibri, sans-serif"}
