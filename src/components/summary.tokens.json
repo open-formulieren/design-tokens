@@ -13,15 +13,10 @@
       }
     },
     "utrecht-data-list": {
-      "padding-block-end": {"value": "20px"},
-      "item-key": {
-        "laptop": {
-          "font-weight": {"value": "400"}
-        }
-      },
-      "laptop": {
+      "item": {
         "display": {"value": "flex"}
-      }
+      },
+      "padding-block-end": {"value": "20px"}
     }
   }
 }
