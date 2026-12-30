@@ -4,11 +4,7 @@
       "background-color": {"value": "{of.color.bg}"},
       "inset-block-start": {"value": "{of.app.grid-column-gap}"},
       "mobile": {
-        "box-shadow": {"value": "0px 0px 2px 0px rgba(0, 0, 0, 0.2)"},
-        "padding-block-end": {"value": "15px"},
-        "padding-block-start": {"value": "15px"},
-        "padding-inline-end": {"value": "15px"},
-        "padding-inline-start": {"value": "15px"}
+        "box-shadow": {"value": "0px 0px 2px 0px rgba(0, 0, 0, 0.2)"}
       },
       "mobile-header": {
         "color": {"value": "inherit"},
