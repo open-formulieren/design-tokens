@@ -1,5 +1,11 @@
 # Changes
 
+## 2.0.0 (2026-12-30)
+
+Cleanup release.
+
+- Removed the token value definitions specific to (mobile) viewports.
+
 ## 1.2.0 (2026-09-09)
 
 Small theme update.
